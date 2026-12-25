@@ -272,13 +272,13 @@ section {
   .main-container .image {
     z-index: -1;
     width: 50%;
-    height: 60%;
+    height: 50%;
   }
 }
 @media (max-width: 400px) {
   .main-container .image {
     width: 40%;
-    height: 50%;
+    height: 45%;
     margin-bottom: 0px;
   }
   .main-container .content {
